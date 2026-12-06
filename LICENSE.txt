@@ -1,0 +1,14 @@
+NR Code Assistant — free public beta
+Copyright © 2026 azizbek-tools (NR Code Assistant publisher)
+
+The publisher permits you to download, install, and use this release free of
+charge in Visual Studio Code, including for work and business use. This
+permission applies to this release. Copyright in the original software
+remains with its rights holder. Other rights remain reserved, subject to
+applicable law.
+
+Bundled third-party components remain available under their own license
+terms. Their license and notice files are included in the installer.
+
+Future releases or separately offered hosted services may have their own
+terms.
