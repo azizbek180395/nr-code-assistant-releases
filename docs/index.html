@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NR Code Assistant — VS Code үшін офлайн код ассистенті</title>
+  <meta name="description" content="NR Code Assistant — VS Code үшін тегін жергілікті код көмекшісі. Жобадан код іздеңіз, түзету ұсынысын қарап, нәтижені сынақпен тексеріңіз.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://azizbek180395.github.io/nr-code-assistant-releases/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NR Code Assistant — офлайн код ассистенті">
+  <meta property="og:description" content="VS Code үшін тегін сынақ нұсқасы. Кодты іздеу, түзету ұсынысы және сынақпен тексеру.">
+  <meta property="og:url" content="https://azizbek180395.github.io/nr-code-assistant-releases/">
+  <style>
+    :root { color-scheme: light; --ink: #112423; --muted: #425653; --line: #c7d8d4; --accent: #116350; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #f4f8f6; font: 1rem/1.6 system-ui, sans-serif; }
+    main, footer { margin: 0 auto; width: min(100% - 40px, 760px); }
+    header { padding: clamp(44px, 9vw, 88px) 0 30px; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2.25rem, 7vw, 4.1rem); letter-spacing: -.06em; line-height: 1.05; }
+    h2 { font-size: 1.42rem; letter-spacing: -.035em; line-height: 1.2; }
+    header p { max-width: 54ch; margin: 18px 0 24px; font-size: 1.1rem; color: var(--muted); }
+    a { color: #0b614d; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #0b614d; outline-offset: 4px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: center; }
+    .download { padding: 10px 16px; border-radius: 7px; color: white; background: var(--accent); font-weight: 700; text-decoration: none; }
+    .download:hover { background: #0c5041; }
+    .block { padding: 23px 0; border-top: 1px solid var(--line); }
+    ul, ol { margin: 12px 0 0; padding-left: 22px; }
+    li + li { margin-top: 7px; }
+    .block p { margin-top: 10px; color: var(--muted); }
+    footer { padding: 24px 0 36px; border-top: 1px solid var(--line); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NR Code Assistant</h1>
+      <p>VS Code үшін қазақша интерфейсі бар офлайн код ассистенті. Жобаңыздан код іздеңіз, түзету ұсынысын қарап шығыңыз және қолдау көрсетілетін сынақтарды іске қосыңыз.</p>
+      <div class="actions">
+        <a class="download" href="https://github.com/azizbek180395/nr-code-assistant-releases/releases/download/v0.29.0/nr-code-assistant-0.29.0.vsix">Тегін жүктеу (.vsix)</a>
+        <a href="https://github.com/azizbek180395/nr-code-assistant-releases/releases/tag/v0.29.0">0.29.0 сынақ нұсқасы</a>
+      </div>
+    </header>
+
+    <section class="block" aria-labelledby="features">
+      <h2 id="features">Кодпен жұмыс</h2>
+      <ul>
+        <li>Жоба ішінен кодты тауып, файлдар арасындағы import байланыстарын көріңіз.</li>
+        <li>Жергілікті модельді баптағаннан кейін, редакторда Tab арқылы ұсыныс қабылдаңыз.</li>
+        <li>Агент ұсынған өзгерісті және қолдау көрсетілетін сынақтардың нәтижесін қарап шығыңыз.</li>
+      </ul>
+      <p>Офлайн режим әдепкіде қосулы. Жергілікті режимде жоба мен модель компьютеріңізде қалады.</p>
+    </section>
+
+    <section class="block" aria-labelledby="install">
+      <h2 id="install">VS Code-қа орнату</h2>
+      <ol>
+        <li>Компьютерде <a href="https://code.visualstudio.com/Download">VS Code 1.105 немесе одан жаңа үйлесімді нұсқасын</a> ашыңыз.</li>
+        <li><strong>Extensions → … → Install from VSIX</strong> тармағында жүктелген файлды таңдаңыз.</li>
+        <li>Жоба бумасын ашып, пәрмендер тізімінен <strong>NR Code Assistant: Ашу</strong> пәрменін орындаңыз.</li>
+      </ol>
+      <p>Модельмен жұмыс істеу үшін жергілікті модельді бөлек орнатыңыз. Осы бетті телефоннан ашуға, ал кеңейтімді компьютердегі VS Code-қа орнатуға болады.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/azizbek180395/nr-code-assistant-releases">GitHub-тағы нұсқаулық</a> ·
+    <a href="https://github.com/azizbek180395/nr-code-assistant-releases/issues">Кері байланыс</a>
+  </footer>
+</body>
+</html>
